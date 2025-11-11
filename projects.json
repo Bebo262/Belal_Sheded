@@ -1,0 +1,120 @@
+[
+  {
+    "title": "Cairo Code",
+    "role": "Front-End Developer",
+    "category": "Marketing",
+    "stack": ["HTML","CSS","Bootstrap","JavaScript"],
+    "link": "https://bebo262.github.io/CairoCode/",
+    "summary": "Marketing agency for medical field.",
+    "highlights": [
+      "Healthcare-focused landing with clear value proposition",
+      "Reusable Bootstrap components and responsive grid",
+      "Accessible color contrast and clear CTAs"
+    ],
+    "image": "cairo-code-Sc.png",
+    "images": [
+      "cairo-code-Sc.png",
+      "cairo-code-Scre.png",
+      "cairo-code-Scree.png",
+      "cairo-code-Screen.png",
+      "cairo-code-Screens.png",
+      "cairo-code-Screensh.png",
+      "cairo-code-Screensho.png"
+    ]
+  },
+  {
+    "title": "TechNews",
+    "role": "Front-End Developer",
+    "category": "Media",
+    "stack": ["HTML","CSS","Bootstrap"],
+    "link": "https://bebo262.github.io/TechNews/",
+    "summary": "Online newspaper startup.",
+    "highlights": [
+      "Editor-style content cards and long-form readability",
+      "Scannable hierarchy and category navigation",
+      "Newsletter subscription UX"
+    ],
+    "image": "technews-cc.png",
+    "images": [
+      "technews-cc.png",
+      "technews-ccc.png",
+      "technews-cccc.png",
+      "technews-ccccc.png",
+      "technews-cccccc.png",
+      "technews-cccccccc.png",
+      "technews-xc.png"
+    ]
+  },
+  {
+    "title": "Pulse",
+    "role": "Front-End Developer",
+    "category": "Marketing",
+    "stack": ["HTML","CSS","Bootstrap","JavaScript"],
+    "link": "https://bebo262.github.io/marketing/",
+    "summary": "Marketing agency website.",
+    "highlights": [
+      "Strong hero + trust markers",
+      "Service cards and case-style project modules",
+      "Form UX with clear validation"
+    ],
+    "image": "pulse-qa.png",
+    "images": [
+      "pulse-qa.png",
+      "pulse-qaa.png",
+      "pulse-qaaz.png",
+      "pulse-qaz.png",
+      "pulse-qq.png",
+      "pulse-zz.png"
+    ]
+  },
+  {
+    "title": "Luxury Kitchenware",
+    "role": "Front-End Developer",
+    "category": "B2B",
+    "stack": ["HTML","CSS","Bootstrap","JavaScript"],
+    "link": "https://bebo262.github.io/Kitchenware/",
+    "summary": "B2B wooden kitchenware company.",
+    "highlights": [
+      "Warm premium aesthetics for B2B buyers",
+      "Product/category cards with tags",
+      "Lead-gen contact section with select inputs"
+    ],
+    "image": "kitchenware-bg.png",
+    "images": [
+      "kitchenware-bg.png",
+      "kitchenware-c.png",
+      "kitchenware-hy.png",
+      "kitchenware-jjjj.png",
+      "kitchenware-ju.png"
+    ]
+  },
+  {
+    "title": "Frenzy",
+    "role": "Front-End Developer",
+    "category": "Gaming",
+    "stack": ["HTML","CSS","Bootstrap","JavaScript"],
+    "link": "https://bebo262.github.io/Frenzy/",
+    "summary": "Gaming center platform for tournaments & streaming.",
+    "highlights": [
+      "Dark neon UI with accessible contrast",
+      "Modular cards for games, tools, streams",
+      "Scalable sections and tabs"
+    ],
+    "image": "frenzy-d.png",
+    "images": [
+      "frenzy-d.png",
+      "frenzy-e.png",
+      "frenzy-f.png",
+      "frenzy-g.png",
+      "frenzy-h.png",
+      "frenzy-j.png",
+      "frenzy-q.png",
+      "frenzy-r.png",
+      "frenzy-s.png",
+      "frenzy-screenshot.png",
+      "frenzy-t.png",
+      "frenzy-w.png",
+      "frenzy-y.png"
+    ]
+  }
+]

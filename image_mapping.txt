@@ -1,0 +1,50 @@
+Image Mapping Report
+====================
+
+Cairo Code (9 images):
+- cairo-code-S.png
+- cairo-code-Sc.png
+- cairo-code-Scre.png
+- cairo-code-Scree.png
+- cairo-code-Screen.png
+- cairo-code-Screens.png
+- cairo-code-Screensh.png
+- cairo-code-Screensho.png
+- cairo-code-Screenshot.png
+
+TechNews (8 images):
+- technews-c.png
+- technews-cc.png
+- technews-ccc.png
+- technews-cccc.png
+- technews-ccccc.png
+- technews-cccccc.png
+- technews-cccccccc.png
+- technews-xc.png
+
+Pulse (6 images):
+- pulse-qa.png
+- pulse-qaa.png
+- pulse-qaaz.png
+- pulse-qaz.png
+- pulse-qq.png
+- pulse-zz.png
+
+Kitchenware (4 images):
+- kitchenware-bg.png
+- kitchenware-hy.png
+- kitchenware-jjjj.png
+- kitchenware-ju.png
+
+Frenzy (11 images):
+- frenzy-d.png
+- frenzy-e.png
+- frenzy-f.png
+- frenzy-g.png
+- frenzy-h.png
+- frenzy-j.png
+- frenzy-q.png
+- frenzy-r.png
+- frenzy-t.png
+- frenzy-w.png
+- frenzy-y.png

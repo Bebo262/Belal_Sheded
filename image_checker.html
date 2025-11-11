@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Checker</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        .project { margin: 30px 0; border: 2px solid #333; padding: 20px; }
+        .project h2 { margin-top: 0; }
+        .images { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+        .image-item { border: 1px solid #ccc; padding: 10px; text-align: center; }
+        .image-item img { max-width: 100%; height: auto; }
+        .image-item .filename { font-size: 12px; margin-top: 5px; word-break: break-all; }
+    </style>
+</head>
+<body>
+    <h1>Image Verification Tool</h1>
+    <p>Check each image to ensure it matches the correct project.</p>
+    <div id="projects"></div>
+    <script>
+        const projects = [
+            {
+                title: "Cairo Code",
+                images: ["cairo-code-S.png", "cairo-code-Sc.png", "cairo-code-Scre.png", "cairo-code-Scree.png", "cairo-code-Screen.png", "cairo-code-Screens.png", "cairo-code-Screensh.png", "cairo-code-Screensho.png", "cairo-code-Screenshot.png"]
+            },
+            {
+                title: "TechNews",
+                images: ["technews-c.png", "technews-cc.png", "technews-ccc.png", "technews-cccc.png", "technews-ccccc.png", "technews-cccccc.png", "technews-cccccccc.png", "technews-xc.png"]
+            },
+            {
+                title: "Pulse",
+                images: ["pulse-qa.png", "pulse-qaa.png", "pulse-qaaz.png", "pulse-qaz.png", "pulse-qq.png", "pulse-zz.png"]
+            },
+            {
+                title: "Kitchenware",
+                images: ["kitchenware-bg.png", "kitchenware-hy.png", "kitchenware-jjjj.png", "kitchenware-ju.png"]
+            },
+            {
+                title: "Frenzy",
+                images: ["frenzy-d.png", "frenzy-e.png", "frenzy-f.png", "frenzy-g.png", "frenzy-h.png", "frenzy-j.png", "frenzy-q.png", "frenzy-r.png", "frenzy-t.png", "frenzy-w.png", "frenzy-y.png"]
+            }
+        ];
+        
+        const container = document.getElementById('projects');
+        projects.forEach(project => {
+            const div = document.createElement('div');
+            div.className = 'project';
+            div.innerHTML = `<h2>${project.title}</h2><div class="images"></div>`;
+            const imagesDiv = div.querySelector('.images');
+            project.images.forEach(img => {
+                const item = document.createElement('div');
+                item.className = 'image-item';
+                item.innerHTML = `
+                    <img src="${img}" alt="${img}" onerror="this.parentElement.style.border='3px solid red'; this.parentElement.innerHTML+='<p style=color:red>❌ Image not found</p>'">
+                    <div class="filename">${img}</div>
+                `;
+                imagesDiv.appendChild(item);
+            });
+            container.appendChild(div);
+        });
+    </script>
+</body>
+</html>
